@@ -1,0 +1,19 @@
+{
+  "name": "blockchain_project",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "contracts",
+    "backend",
+    "web",
+    "indexer",
+    "shared"
+  ],
+  "scripts": {
+    "dev": "echo run module dev scripts next",
+    "test": "echo no tests yet"
+  },
+  "devDependencies": {
+    "hardhat": "^3.2.0"
+  }
+}
